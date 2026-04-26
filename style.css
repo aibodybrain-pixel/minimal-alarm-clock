@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0f0f0f;
+  font-family: 'Helvetica Neue', sans-serif;
+  color: #fff;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+.clock {
+  font-size: 72px;
+  font-weight: 200;
+  letter-spacing: 4px;
+  color: #fff;
+}
+
+.alarm-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.alarm-section label {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #666;
+}
+
+input[type="time"] {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #333;
+  color: #fff;
+  font-size: 36px;
+  font-weight: 200;
+  text-align: center;
+  padding: 8px 0;
+  outline: none;
+  width: 180px;
+  color-scheme: dark;
+}
+
+.btn {
+  background: transparent;
+  border: 1px solid #333;
+  color: #fff;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 12px 40px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn:hover {
+  border-color: #fff;
+}
+
+.btn.active {
+  border-color: #fff;
+  background: #fff;
+  color: #0f0f0f;
+}
+
+.status {
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #555;
+  height: 16px;
+}
+
+.status.ringing {
+  color: #fff;
+  animation: blink 0.8s step-start infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
